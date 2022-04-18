@@ -82,3 +82,8 @@ Fix: 00 메서드 NPE 발생 수정
 - Templates 활용한 통일된 PR 작성(.github 폴더)
 - PR 생성 시 Issues와 연결
 
+
+---
+
+**작성자**
+`쿠킴`

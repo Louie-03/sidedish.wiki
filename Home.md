@@ -13,3 +13,11 @@
 | 🌐 FE | [쥬](https://github.com/sju02048) | 개발 수영 중인 쥬예요 🏊 |
 | 🤖 BE | [루이](https://github.com/Louie-03) | 해맑은 막내 루이입니다~! |
 | 🤖 BE | [쿠킴](https://github.com/ku-kim) | 사이드 디쉬는 쉪이 쿠킴하겠습니다. |
+
+
+---
+
+### 📚 Docs
+
+- [Ground Rule](https://github.com/Louie-03/sidedish/wiki/Ground-Rule)
+- [Day 1 : 협업, Ground Rule](https://github.com/Louie-03/sidedish/wiki/Day-1--:-%ED%98%91%EC%97%85,-Groud-Rule)

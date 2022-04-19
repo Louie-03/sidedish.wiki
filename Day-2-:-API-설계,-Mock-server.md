@@ -43,13 +43,8 @@
 # 정기 회의
 
 - [x]  기능 요구사항 분석
-    - [ ]  프론트끼리 정리해서 얘기해보기
+    - [x]  프론트끼리 정리해서 얘기해보기
 - [x]  Mock API Server
-    - email
-        - 루이 : dhdustnr0134@naver.com
-        - 쥬 : jestablisher@gmail.com
-        - 도리 : [2017100214@khu.ac.kr](mailto:2017100214@khu.ac.kr)
-        - 쿠킴 : kukim.dev@gmail.com
 - [x]  API 설계
     - [x]  분야별 회의 후 다시 얘기하기
 

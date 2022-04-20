@@ -10,7 +10,6 @@ API, DB 설계안 없이 시작하다 보니 프론트 개발자는 단순 view,
 Mockup API Sever를 도입하기로 했다. Mockup API는 코딩없이 비교적 간단하게 만들 수 있었기에 프론트엔드와 함께 설계하며 만들 수 있었다. 백엔드 입장에서 프론트엔드가 원하고 필요한 API 피드백을 빠르게 받을 수 있고, 프론트엔드는 실 API 서버 배포 전에도 개발을 할 수 있다는 이점을 가질 수 있다.  
 
 **기술선택**  
-
 postman mockserver, node.js(JSON Server), node.js(express) 기술 중 프론트가 JS를 사용하기에 node도 고려했으나, postman의 손쉬운 사용과 외부 접속가능, API 문서화 제공해주기에 postman을 선택하게되었다.
 
 ### 구현

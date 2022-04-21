@@ -19,5 +19,15 @@
 
 ### 📚 Docs
 
+#### 설계 & 고민
+- [Mockup API Server](https://github.com/Louie-03/sidedish/wiki/Mockup-API-Server)
+- [컴포넌트 단위 설계](https://github.com/Louie-03/sidedish/wiki/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%8B%A8%EC%9C%84-%EC%84%A4%EA%B3%84)
+- [배포 아키텍처](https://github.com/Louie-03/sidedish/wiki/%EB%B0%B0%ED%8F%AC-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
+- [데이터베이스 설계 (ERD)](https://github.com/Louie-03/sidedish/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%84%A4%EA%B3%84-(ERD))
+- [요구사항 분석과 프로젝트 기간 계획 [BE]](https://github.com/Louie-03/sidedish/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D%EA%B3%BC-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EA%B0%84-%EA%B3%84%ED%9A%8D---%5BBE%5D)
+
+#### Rule & 회고
 - [Ground Rule](https://github.com/Louie-03/sidedish/wiki/Ground-Rule)
 - [Day 1 : 협업, Ground Rule](https://github.com/Louie-03/sidedish/wiki/Day-1--:-%ED%98%91%EC%97%85,-Groud-Rule)
+- [Day 2 : API 설계, Mock server](https://github.com/Louie-03/sidedish/wiki/Day-2-:-API-%EC%84%A4%EA%B3%84,-Mock-server)
+- [Day 3 : 첫 번째 PR, 프로젝트 환경세팅](https://github.com/Louie-03/sidedish/wiki/Day-3-:-%EC%B2%AB-%EB%B2%88%EC%A7%B8-PR,-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%99%98%EA%B2%BD%EC%84%B8%ED%8C%85)

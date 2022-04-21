@@ -38,7 +38,7 @@
 
 ### 프론트 단에서 보관하고 있을 상태
 
-```json
+```js
  [
 		{
 			"sidedishId": 0, //number
@@ -76,7 +76,7 @@ GET /event/${selected(number)}
 
 response 
 
-```json
+```js
  [
 		{
 			"sidedishId": 0, //number
@@ -130,7 +130,7 @@ response
 GET /sidedish/id   
 ```
 
-```json
+```js
 {
 	 "sidedishId": 0, //number
 		"image": [string,string,string], //array

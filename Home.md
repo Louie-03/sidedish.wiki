@@ -31,3 +31,4 @@
 - [Day 1 : 협업, Ground Rule](https://github.com/Louie-03/sidedish/wiki/Day-1--:-%ED%98%91%EC%97%85,-Groud-Rule)
 - [Day 2 : API 설계, Mock server](https://github.com/Louie-03/sidedish/wiki/Day-2-:-API-%EC%84%A4%EA%B3%84,-Mock-server)
 - [Day 3 : 첫 번째 PR, 프로젝트 환경세팅](https://github.com/Louie-03/sidedish/wiki/Day-3-:-%EC%B2%AB-%EB%B2%88%EC%A7%B8-PR,-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%99%98%EA%B2%BD%EC%84%B8%ED%8C%85)
+- [Day 4 : 미니 데모 준비, 협업 방식 공유](https://github.com/Louie-03/sidedish/wiki/Day-4-:-%EB%AF%B8%EB%8B%88-%EB%8D%B0%EB%AA%A8-%EC%A4%80%EB%B9%84,-%ED%98%91%EC%97%85-%EB%B0%A9%EC%8B%9D-%EA%B3%B5%EC%9C%A0)

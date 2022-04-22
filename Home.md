@@ -32,3 +32,5 @@
 - [Day 2 : API 설계, Mock server](https://github.com/Louie-03/sidedish/wiki/Day-2-:-API-%EC%84%A4%EA%B3%84,-Mock-server)
 - [Day 3 : 첫 번째 PR, 프로젝트 환경세팅](https://github.com/Louie-03/sidedish/wiki/Day-3-:-%EC%B2%AB-%EB%B2%88%EC%A7%B8-PR,-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%99%98%EA%B2%BD%EC%84%B8%ED%8C%85)
 - [Day 4 : 미니 데모 준비, 협업 방식 공유](https://github.com/Louie-03/sidedish/wiki/Day-4-:-%EB%AF%B8%EB%8B%88-%EB%8D%B0%EB%AA%A8-%EC%A4%80%EB%B9%84,-%ED%98%91%EC%97%85-%EB%B0%A9%EC%8B%9D-%EA%B3%B5%EC%9C%A0)
+- [Day 5 : 오늘도 구현중, 두 번째 PR, 주간회고](https://github.com/Louie-03/sidedish/wiki/Day-5-:-%EC%98%A4%EB%8A%98%EB%8F%84-%EA%B5%AC%ED%98%84%EC%A4%91,-%EB%91%90-%EB%B2%88%EC%A7%B8-PR,-%EC%A3%BC%EA%B0%84%ED%9A%8C%EA%B3%A0)
+- [Week 1 회고 : 프로젝트 시작과 중간 점검](https://github.com/Louie-03/sidedish/wiki/Week-1-%ED%9A%8C%EA%B3%A0-:-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%9E%91%EA%B3%BC-%EC%A4%91%EA%B0%84-%EC%A0%90%EA%B2%80)
